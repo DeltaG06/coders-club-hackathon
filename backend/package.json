@@ -1,0 +1,33 @@
+{
+  "name": "apnasamadhan-backend",
+  "version": "1.0.0",
+  "description": "ApnaSamadhan AI Grievance Resolution Backend",
+  "main": "dist/server.js",
+  "scripts": {
+    "dev": "nodemon --watch src --watch server.ts -e ts --exec ts-node server.ts",
+    "build": "tsc",
+    "start": "node dist/server.js",
+    "seed:complaints": "ts-node src/scripts/seedComplaints.ts"
+  },
+  "dependencies": {
+    "@google/generative-ai": "^0.21.0",
+    "cloudinary": "^2.9.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "firebase-admin": "^13.7.0",
+    "multer": "^2.1.0",
+    "socket.io": "^4.8.1",
+    "uuid": "^11.1.0"
+  },
+  "devDependencies": {
+    "@types/cors": "^2.8.17",
+    "@types/express": "^5.0.0",
+    "@types/multer": "^2.0.0",
+    "@types/node": "^22.13.5",
+    "@types/uuid": "^10.0.0",
+    "nodemon": "^3.1.9",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.7.3"
+  }
+}
